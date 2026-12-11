@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Music Streaming Visualization</title>
+
+    <link rel="stylesheet" href="Avila_Angel_FinalProjectVisualization_2.css">
+    <script src="https://d3js.org/d3.v3.min.js"></script>
+</head>
+
+    <body>
+
+    <div>
+        <h1 id="MainHeader"> Visualizing Information - Final Project </h1>
+        <h4 id="MainHeader2"> Angel Avila | FA26-IN-NEWM-N328-28012 </h4>
+    
+        <p id="pageLinksBox">
+            <a href="index.html"><button class="linksButton">Visualization</button></a>
+            <span class="inBetweenSpace">|||||</span>
+            <a href="Avila_Angel_FinalProjectVisualization_2.html"><button class="linksButton"><b>Documentation Page</b></button></a>
+            <span class="inBetweenSpace">|||||</span>
+        </p>
+    </div>
+        
+    <br />
+
+    <h3>Description of the dataset</h3>
+    <p class="text">
+        The dataset I chose for my Exploratory Visual Analysis is Global Music Streaming Trends & Listener Insights, created by Atharva Soundankar and published on Kaggle.<br/>
+
+        <br/>This dataset focuses on global music streaming trends from 2018 to 2024, containing 5,000 rows and 12 columns of listener information across 10 different countries and 6 streaming platforms. It includes information about listeners' demographics, such as age and country, along with their music preferences, favorite artists, subscription types, daily listening habits, and engagement with music. The ages of listeners between the ages of 13 and 60, with daily music streaming times ranging from 10 to 600 minutes and the number of songs liked ranging from 1 to 500. The reason that I have chosen this dataset is because it can be used to identify trends, analyze listening to behavior, and explore patterns in the music industry through data visualization, predictive modeling, and machine learning. I wanted to explore how music preferences and streaming habits vary across different countries, age groups, and platforms, and because I love music so much, so when I first found out about this, I had to.<br/>
+
+        <br/><b>Source:</b> https://www.kaggle.com/datasets/atharvasoundankar/global-music-streaming-trends-and-listener-insights
+    </p>
+        
+    <hr>
+        
+    <h3>Video for the Visualization</h3>
+    <video width="1000" controls>
+        <source src="Avila_Angel_FinalProjectVisualization_Video.mp4" type="video/mp4">
+    </video>
+        
+    <hr>
+        
+    <h3>Design Process</h3>
+    <p class="text">
+        As I have found my dataset, I am stuck with the question, "What will my visualization question be?" I took some time to interpet the dataset, analyze the attributes, and that's when I saw it. The attribute 'Streaming Platform' intrigued me. Many people listen to music. The question is, on what platform do they listen to? The question for my visualization is "From the 5000 users, which streaming platform was the most used?" This question will include all, free, and premium users. The all, free, and premium users will help diversify the visualization as each app carries their features and novelties.<br/>
+        
+        <br/>With my question finalized, I took some time to ideate possible visualizations. Below are my sketches.
+    </p>
+
+    <h3>Prototype 1: Donut Chart</h3>
+    <img src="visualization_prototype_1.png" alt="sketch 1" class="prototype">
+    <p class="text">
+        This is my first design. It's a donut graph representing percentages across 6 streaming platforms recorded. Everything had to be centered. This was intended as the page could serve something, and not be casted aside to the left by default. The colored stars show notes that I have written down, so I know what I'd like to see or how it should look like.<br/>
+        
+        <br/>Each slice represents the percentage of the streaming app. It will fluctuate depending on the chosen filter: all, free, and premium. To access this filter, it will be located at the top of the donut graph. Making it a drop-down box will let the user see the options given for this graph. There is also a legend box off to the right side. This is for the user to see which streaming app has the most percentage, and if they were curious to view an exact  amount, hover over the slice. User's are able to hover on a slice to check the amount of users that made this app have that percentage. <br/>
+        
+        <br/>This was not included in the sketch, but I added country as another drop-down box for better interaction. While making the website, I realized that it could use something else for users to see. So, if a user would like to see all, free, or premium users, they can now see it for every country. While there are no drastic changes made to the design, it's right beside the subscription type drop-down box. <br/>
+        
+        <br/> At the bottom of the sketch will show the overall app that is the most popular. That is my question being answers. It'll change based off subscription type and country a user were to choose. 
+    </p>
+
+    <h3>Prototype 2: Bar Chart</h3>
+    <img src="visualization_prototype_2.png" alt="sketch 2" class="prototype">
+    <p class="text">
+        This is my second design. This takes inspiration from the first sketch, with having the user hover to get a number, and the subscription type. The approach for this was a bar chart. Bar charts are good to compare and contrast results. The reason as to why I have no chosen this is because it was too common. It would have been nice to see this in a bar graph, but a donut graph was more visually appealing for this.<br/>
+        
+        <br/>This graph has the same intention of the donut graph, but in bars. It will fluctuate based off subscription type and country, with the addition of users choosing to see it ascend or descend. What works different from this than the donut graph would be the visualization of data. A user would be able to see the length one streaming app would go to, and see how it flucuates with the filters applied.
+    </p>
+        
+    <h3>Rationale of my design choices</h3>
+    <p class="text">
+        As I had my question, I needed to sketch out some visualization that can help answer it. I looked at the internet for some help and to generate some ideas. A bar graph seemed it was the most reasonable visualization, <b>however</b>, I thought it was too easy and too common. Then I saw the pie chart. Given it's basically a bar graph, only difference as it's a circle, it can be more visually appealing. Then I thought to myself...why not make it a donut chart? As I continued my ideation, I decided to stick with the donut graph and bar chart as my 2 visualization.<br/>
+        
+        <br/>In the first sketch, I wanted my everything to be centered. This is so the graph isn't casted aside by default, and then theres this empty space to the right. The donut graph was meant to express percentages. While it could have been user amount, it would have been best to see it as percentages. From afar, a user would only see percntages and it's associated color. That is why I decided to add a legend box with the name of the streaming app and it's color. Each streaming app get's it own color. There is no associated color with it, even if their brand has it. Given that this is a donut graph, there is this blank circle in the middle. Why not make it have text that appears when a user were to hover over a slice? If a user were to hover over it, the color would change a slight lighter, indicating they're hovering over it. While this represents a hover feedback, at the bottom of the graph is text that shows the overall popular streaming app. I wanted this to flucuate. At the top of the graph is a drop-down box. This box stores the subscription types a user can filter through, and the donut graph will change. Hence, the text at the bottom will display that apps popularity based off the filter. The original idea was to have the msot popular streaming app have an image displayed, but realized it was entirely too much for this project. Not only that, but it would have been nice.<br/>
+        The only change I have made with this sketch were adding a new filter for country and the styling of the top headers. It complies with how websites normally look like, while adding some visualization cues to it.<br/>
+        
+        <br/>In the second sketch, it follows the same design process as the donut graph. Only this time, it's a bar graph. The changes made to this one is that there is no legend box, there is a seperate box to display the most popular streaming app, and adding 'ascending' and 'descending' buttons. The legend box is self-explanatory. The bars already represent different streaming apps, and it was going to be soley one color. If a user were to hover over it, it would change into a light color so the user know's they're currently hovering over it. This is so the user can only see one color by default, then see it change when hovering. The seperate box is only to match the main box that holds the bar graph. There was no reason to do so, but it was for the aesthetics. The ascending and descending buttons help see most popular streaming app visually, and then have the text say it at the bottom.
+    </p>
+        
+    <hr>
+        
+    <h3>Answered Questions</h3>
+    <p class="text">
+        In the following images are screenshots to questions I had. One answering my main question, and another answering a sub-question.
+    </p>
+        
+    <img src="visualization_screenshot_1.png" alt="screenshot 1" class="prototype">
+    <p class="text">
+        This is my visualization. Overall, it's pretty normally distributed. This visualization answers the main question, "From the 5000 users, which streaming platform was the most used?" And the answer is...Amazon Music with 861 users! From afar, and by using the legend, I was easily able to determine this without having to hover over the blue slice. 
+    </p>
+        
+    <img src="visualization_screenshot_2.png" alt="screenshot 2" class="prototype"> 
+    <p class="text">
+        This visualization answers a sub-question I had. "What streaming app was most popular for free users in the USA?" I was surprised to see that Apple Music was the most popular among free users in the USA. Considering that Apple Music has lots of cool features when it comes to outputing sound, it's understandable people would go for it than others. 
+    </p>
+
+    <br/>
+    <br/>
+    <br/>
+        
+</body>
+</html>

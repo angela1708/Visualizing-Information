@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Music Streaming Visualization</title>
+
+    <link rel="stylesheet" href="Avila_Angel_FinalProjectVisualization.css">
+    <script src="https://d3js.org/d3.v3.min.js"></script>
+</head>
+
+    <body>
+    
+    <div>
+        <h1 id="MainHeader">Visualizing Information - Final Project </h1>
+        <h4 id="MainHeader2"> Angel Avila | FA26-IN-NEWM-N328-28012 </h4>
+    
+        <p id="pageLinksBox">
+            <a href="index.html"><button class="linksButton"><b>Visualization</b></button></a>
+            <span class="inBetweenSpace">|||||</span>
+            <a href="Avila_Angel_FinalProjectVisualization_2.html"><button class="linksButton">Documentation Page</button></a>
+            <span class="inBetweenSpace">|||||</span>
+        </p>
+    </div>
+        
+    <br />
+
+    <h2>Most Popular Streaming App</h2>
+    <p>Hover over a slice to see the number of users.</p>
+
+    <label>Subscription Type:</label>
+    <select id="subscription">
+        <option value="All">All</option>
+        <option value="Free">Free</option>
+        <option value="Premium">Premium</option>
+    </select>
+
+    <label>Country:</label>
+    <select id="country">
+        <option value="All">All Countries</option>
+    </select>
+
+    <div id="visualization">
+
+        <div id="legendBox">
+            <h3>Legend</h3>
+            <div id="legend"></div>
+        </div>
+
+        <div id="chart"></div>
+
+    </div>
+
+    <h3 id="result"></h3>
+
+    <script src="Avila_Angel_FinalProjectVisualization.js"></script>
+        
+</body>
+</html>
